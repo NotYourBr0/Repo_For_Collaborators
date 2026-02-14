@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+ * No custom CSS needed - using Tailwind CSS only
+ * All styling is done via Tailwind utility classes
+ */
+
+/* Smooth scrolling for the entire page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Basic body styling */
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Focus outline styling for accessibility */
+*:focus-visible {
+  @apply outline-none ring-2 ring-primary-500 ring-offset-2;
+}
